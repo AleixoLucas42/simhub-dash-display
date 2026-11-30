@@ -1,0 +1,38 @@
+{
+  "AutomaticReconnect": false,
+  "SerialPortName": "COM7",
+  "StartupDelayMs": 0,
+  "IsConnecting": false,
+  "IsEnabled": false,
+  "LogIncomingData": false,
+  "IsConnected": false,
+  "BaudRate": 115200,
+  "DtrEnable": true,
+  "RtsEnable": true,
+  "EditorExpanded": true,
+  "Name": "Custom Serial device",
+  "Description": "Serial device",
+  "LastErrorDate": "2026-11-24T22:46:11.4479501-03:00",
+  "LastErrorMessage": null,
+  "IsFreezed": false,
+  "SettingsBuilder": {
+    "Settings": [],
+    "IsEditMode": false,
+    "Prefix": null
+  },
+  "OnConnectMessage": {
+    "Expression": ""
+  },
+  "OnDisconnectMessage": {
+    "Expression": ""
+  },
+  "UpdateMessages": [
+    {
+      "Message": {
+        "Expression": "'' + isnull([DataCorePlugin.GameData.NewData.Gear], 'N') + ';' + isnull([DataCorePlugin.GameData.NewData.Rpms], 0) + ';' + isnull([DataCorePlugin.GameData.NewData.CarSettings_MaxRPM], 1) + ';' + isnull([DataCorePlugin.GameData.NewData.CurrentLapTime], '00:00.00') + ';' + isnull([DataCorePlugin.GameData.NewData.BestLapTime], '00:00.00') + ';' + isnull([PersistantTrackerPlugin.SessionBestLiveDeltaSeconds], 0.0) + ';' + isnull([DataCorePlugin.GameData.NewData.Flag_Yellow], 0) + ';' + isnull([DataCorePlugin.GameData.NewData.Flag_Red], 0) + ';' + isnull([DataCorePlugin.GameData.NewData.Flag_Green], 0) + ';' + isnull([DataCorePlugin.GameData.NewData.Flag_Checkered], 0) + ';' + isnull([DataCorePlugin.GameData.NewData.TCLevel], 0) + ';' + isnull([DataCorePlugin.GameData.NewData.ABSLevel], 0) + ';' + isnull([DataCorePlugin.GameData.NewData.Position], 0) + ';' + isnull([DataCorePlugin.GameData.NewData.StartLights], 0) + ';' + isnull([DataCorePlugin.GameData.NewData.SpeedKmh], 0) + ';' + isnull([DataCorePlugin.GameData.NewData.IsInPitLane], 0) + ';' + isnull([DataCorePlugin.GameData.NewData.SpotterCarLeft], 0) + ';' + isnull([DataCorePlugin.GameData.NewData.SpotterCarRight], 0) + ';' + isnull([DataCorePlugin.GameData.NewData.Flag_Blue], 0) + ';' + isnull([DataCorePlugin.GameData.NewData.TyrePressureFrontLeft], 0) + ';' + isnull([DataCorePlugin.GameData.NewData.TyrePressureFrontRight], 0) + ';' + isnull([DataCorePlugin.GameData.NewData.TyrePressureRearLeft], 0) + ';' + isnull([DataCorePlugin.GameData.NewData.TyrePressureRearRight], 0) + ';' + isnull([DataCorePlugin.GameData.NewData.TyreTemperatureFrontLeft], 0) + ';' + isnull([DataCorePlugin.GameData.NewData.TyreTemperatureFrontRight], 0) + ';' + isnull([DataCorePlugin.GameData.NewData.TyreTemperatureRearLeft], 0) + ';' + isnull([DataCorePlugin.GameData.NewData.TyreTemperatureRearRight], 0) + ';' + isnull([DataCorePlugin.GameData.NewData.FuelPercent], 0) + ';' + isnull([DataCorePlugin.GameData.NewData.Throttle], 0) + ';' + isnull([DataCorePlugin.GameData.NewData.Brake], 0) + ';' + isnull([DataCorePlugin.GameData.NewData.Clutch], 0) + ';' + isnull([DataCorePlugin.GameData.NewData.CompletedLaps], 0) + ';' + isnull([DataCorePlugin.GameData.NewData.TotalLaps], 0) + ';' + isnull([DataCorePlugin.GameData.NewData.SessionTimeLeft], '') + ';' + isnull([DataCorePlugin.GameData.NewData.EngineWarnings], 0) + ';' + isnull([DataCorePlugin.GameData.NewData.WiperLevel], 0) + ';' + isnull([DataCorePlugin.GameData.NewData.Headlights], 0) + ';' + isnull([DataCorePlugin.GameData.NewData.PitLimiterOn], 0) + ';' + isnull([DataCorePlugin.GameData.NewData.EngineMap], 0) + ';' + isnull([DataCorePlugin.GameData.NewData.EngineIgnitionOn], 0) + ';' + isnull([DataCorePlugin.GameData.NewData.EngineStarted], 0) + ';' + isnull([DataCorePlugin.GameData.NewData.TurnIndicatorLeft], 0) + ';' + isnull([DataCorePlugin.GameData.NewData.TurnIndicatorRight], 0) + ';' + isnull([DataCorePlugin.CurrentGame], 'Unknown') + ';' + isnull([DataCorePlugin.GameRawData.TruckValues.CurrentValues.MotorValues.BrakeValues.ParkingBrake], 0) + ';' + isnull([DataCorePlugin.GameRawData.TruckValues.CurrentValues.LightsValues.BeamLow], 0) + ';' + isnull([DataCorePlugin.GameRawData.TruckValues.CurrentValues.LightsValues.BeamHigh], 0) + ';' + isnull([DataCorePlugin.GameRawData.CommonValues.NextRestStop.Minutes], -1) + ';' + ((isnull([DataCorePlugin.GameRawData.TruckValues.CurrentValues.DamageValues.Cabin], 0) + isnull([DataCorePlugin.GameRawData.TruckValues.CurrentValues.DamageValues.Chassis], 0) + isnull([DataCorePlugin.GameRawData.TruckValues.CurrentValues.DamageValues.Engine], 0) + isnull([DataCorePlugin.GameRawData.TruckValues.CurrentValues.DamageValues.Transmission], 0) + isnull([DataCorePlugin.GameRawData.TruckValues.CurrentValues.DamageValues.WheelsAvg], 0)) / 5 * 100) + ';' + isnull([DataCorePlugin.GameRawData.TruckValues.CurrentValues.DashboardValues.CruiseControlSpeed.Kph], 0) + ';' + isnull([DataCorePlugin.GameRawData.Graphics.WiperLV], 0) + ';' + isnull([DataCorePlugin.GameRawData.Graphics.LightsStage], 0) + '\\n'"
+      },
+      "IsEnabled": true,
+      "MaximumFrequency": 60
+    }
+  ]
+}
