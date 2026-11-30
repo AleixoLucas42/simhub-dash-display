@@ -2,8 +2,6 @@
 
 Painel auxiliar para acompanhar informações da sua sessão de corrida pelo SimHub. Este guia é para configuração e uso do aparelho; é necessário adquirir o mesmo.
 
-![aparelho](ALXV28P-1.jpg)
-
 ## O que você precisa
 
 - O painel SimHub Dash Display (Adquirir o dispositivo).
@@ -71,7 +69,9 @@ Outro programa pode estar usando a porta COM. Feche monitores seriais, ferrament
 
 ### Como atualizo o firmware?
 
-A ferramenta de atualização simplificada ainda está em desenvolvimento. Quando estiver disponível, o link para baixar o atualizador e as instruções serão publicados junto aos arquivos de lançamento do projeto.
+Utilize a sessão de Releases para atualizar a versão do dispositivo. Se necessário, desbloqueie o atualizador nas propriedades do executavel no windows.
+
+![unblock](unblock.png)
 
 ## Mais informações
 
