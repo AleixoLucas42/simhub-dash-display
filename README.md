@@ -2,6 +2,8 @@
 
 Painel auxiliar para acompanhar informações da sua sessão de corrida pelo SimHub. Este guia é para configuração e uso do aparelho; é necessário adquirir o mesmo.
 
+![aparelho](ALXV28P-1.jpg)
+
 ## O que você precisa
 
 - O painel SimHub Dash Display (Adquirir o dispositivo).
