@@ -69,7 +69,7 @@ Outro programa pode estar usando a porta COM. Feche monitores seriais, ferrament
 
 ### Como atualizo o firmware?
 
-Utilize a sessão de Releases para atualizar a versão do dispositivo. Se necessário, desbloqueie o atualizador nas propriedades do executavel no windows.
+Utilize a sessão de [Releases](https://github.com/AleixoLucas42/simhub-dash-display/releases) para atualizar a versão do dispositivo. Se necessário, desbloqueie o atualizador nas propriedades do executavel no windows.
 
 ![unblock](unblock.png)
 
