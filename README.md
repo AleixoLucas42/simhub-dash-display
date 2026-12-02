@@ -1,5 +1,8 @@
 # SimHub Dash Display
 
+\>\> [ATUALIZAÇÕES](https://github.com/AleixoLucas42/simhub-dash-display/releases) \<\<
+
+
 Painel auxiliar para acompanhar informações da sua sessão de corrida pelo SimHub. Este guia é para configuração e uso do aparelho; é necessário adquirir o mesmo.
 
 ![SimDash](ALXV28P.jpg)
